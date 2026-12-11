@@ -1,0 +1,16 @@
+data/raw/
+__pycache__/
+*.pyc
+.venv/
+feature_matching/pairs/
+uv.lock
+data/prepared/
+# results: only the light ones are tracked
+*/results/**
+!*/results/**/
+!*/results/**/summary.jsonl
+!*/results/**/report.md
+!*/results/**/plots/*
+!*/results/summary/*
+!*/results/poses/**
+!*/results/est_poses_depth_prior/*/flythrough.mp4

@@ -1,0 +1,17 @@
+sigmoid_t1_a 700 frames | ATE rmse 0.42 mm (path 53 mm), rot err median 0.44 max 2.15 deg, scale 0.59
+trans_t3_a 250 frames | ATE rmse 0.20 mm (path 12 mm), rot err median 0.14 max 0.48 deg, scale 0.67
+trans_t4_b 597 frames | ATE rmse 0.22 mm (path 22 mm), rot err median 0.71 max 0.99 deg, scale 0.25
+desc_t4_a 148 frames | ATE rmse 0.19 mm (path 25 mm), rot err median 0.59 max 1.30 deg, scale 0.92
+sigmoid_t2_a 514 frames | ATE rmse 0.67 mm (path 44 mm), rot err median 0.22 max 0.43 deg, scale 0.58
+trans_t2_a 194 frames | ATE rmse 1.12 mm (path 52 mm), rot err median 0.22 max 1.12 deg, scale 0.68
+cecum_t4_a 465 frames | ATE rmse 1.04 mm (path 77 mm), rot err median 2.19 max 5.52 deg, scale 0.46
+cecum_t1_a 276 frames | ATE rmse 0.93 mm (path 55 mm), rot err median 0.59 max 0.96 deg, scale 1.46
+cecum_t1_a prior vs GT depth: 9.90 mm mean abs, AbsRel 0.232
+cecum_t4_a prior vs GT depth: 16.09 mm mean abs, AbsRel 0.394
+desc_t4_a prior vs GT depth: 4.76 mm mean abs, AbsRel 0.169
+sigmoid_t1_a prior vs GT depth: 2.92 mm mean abs, AbsRel 0.123
+sigmoid_t2_a prior vs GT depth: 4.90 mm mean abs, AbsRel 0.155
+trans_t1_a prior vs GT depth: 3.73 mm mean abs, AbsRel 0.166
+trans_t2_a prior vs GT depth: 3.66 mm mean abs, AbsRel 0.143
+trans_t3_a prior vs GT depth: 3.27 mm mean abs, AbsRel 0.097
+trans_t4_b prior vs GT depth: 6.97 mm mean abs, AbsRel 0.180

@@ -1,0 +1,21 @@
+[project]
+name = "extra-vision"
+version = "0.1.0"
+description = "Learned features and 3D Gaussian Splatting in dark, tube-like scenes"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "opencv-python",
+    "pillow",
+    "kornia",
+    "torch",
+    "scipy",
+    "matplotlib",
+    "lpips",
+    "transformers",
+    "lightglue @ git+https://github.com/cvg/LightGlue.git",
+    "romatch @ git+https://github.com/Parskatt/RoMa.git",
+]
+
+[tool.uv]
+package = false
