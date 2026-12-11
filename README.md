@@ -7,6 +7,12 @@ Two projects on the C3VD colonoscopy phantom: a dark tube lit by the camera's ow
 | [feature_matching](feature_matching) | Which local-feature matcher works on smooth, dark frames, and how fast is it? |
 | [gaussian_splatting](gaussian_splatting) | Can the tube be reconstructed in 3D from the video alone? |
 
+![matches](docs/matching.jpg)
+*Same frame pair, clean and dark: SIFT finds almost nothing, RoMa keeps most matches correct (green = correct, red = wrong).*
+
+![fly-through](docs/flythrough.gif)
+*3D Gaussian Splatting built from the video only (poses from matching, depth from a pretrained network); camera path through the real recording.*
+
 ## Data
 
 Download into `data/raw/`.

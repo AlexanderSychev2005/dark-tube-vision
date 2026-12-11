@@ -1,5 +1,7 @@
 # 3D Gaussian Splatting of a tube from video alone
 
+![fly-through](../docs/flythrough.gif)
+
 A scene is a cloud of 3D Gaussians (position, size, orientation, opacity, colour) optimised so that its renders match the video frames ([gsplat](https://github.com/nerfstudio-project/gsplat)). Here it runs on the 9 C3VD sequences in three settings, from the most to the least information given:
 
 1. ground-truth camera poses and depth maps;

@@ -1,5 +1,7 @@
 # Feature matching on smooth, dark frames
 
+![matches](../docs/matching.jpg)
+
 Nine matchers, one pair list per dataset, one metric per dataset kind. Image pairs from C3VD (smooth tube wall, camera motion) and HPatches (planar scenes with illumination or viewpoint change), each also at three simulated darkness levels.
 
 ## Methods
