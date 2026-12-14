@@ -78,7 +78,8 @@ Median ATE % over the 9 sequences, and in how many of them the method is trackin
 | xfeat-lg + BA | 9.3 | 0/13 | 21 mm | 98 mm |
 | xfeat-lg + BA, dark (12 runs) | 7.4 | 0/12 | 36 mm | |
 | **droid** | **0.38** | **13/13** | **0.8 mm** | **5.8 mm** |
-| droid, dark (5 runs) | 8.7 | 1/5 | 18 mm | 95 mm |
+| droid, dim | 1.68 | 13/13 | 3.4 mm | 22 mm |
+| droid, dark | 8.3 | 2/13 | 19 mm | 92 mm |
 
 ### C3VDv2: two full screening videos, 5500 frames and 7.7-8.5 m each, real phantom video
 
@@ -107,7 +108,7 @@ The video goes in and out of the colon, so the static camera is already close: A
 
 ## Findings
 
-- DROID-SLAM is the only method that tracks everywhere on clean video and degrades slowly with darkness on short sequences (0.8 → 1.6 % ATE). On the long synthetic trajectories it breaks once the frames are dark (drift 6 → 95 mm per metre).
+- DROID-SLAM is the only method that tracks everywhere on clean video and degrades slowly with darkness on short sequences (0.8 → 1.6 % ATE). On the 1 m synthetic trajectories light decides it: drift per metre is 6 mm clean, 22 mm at `dim` (half the light), 92 mm at `dark` (a quarter), where it is no better than a static camera.
 - The classical VO (XFeat-LG) is light and fast but loses track on half of the hard sequences; bundle adjustment halves its error where it tracks (7.0 → 3.1 %). It does not survive real screening video (C3VDv2: bubbles, specular highlights, motion blur), since it has no relocalisation.
 - COLMAP is the most accurate when it registers the sequence, but registers too little of most endoscopy sequences.
 - VGGT and MASt3R-SLAM do not track on this data: VGGT is about as good as a static camera, MASt3R-SLAM creates 1-9 key frames per sequence and stops.

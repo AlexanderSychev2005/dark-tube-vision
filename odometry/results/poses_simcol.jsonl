@@ -2,29 +2,38 @@
 {"seq": "B1", "tag": "colmap", "tracked": 0.042464612822647796, "drift_300": null, "drift_1200": null}
 {"seq": "B1", "tag": "droid", "tracked": 1.0, "ate_mm": 4.255, "ate_pct": 0.38, "rot_med_deg": 0.51, "path_mm": 1108.7, "drift_300": [0.5, 276.0], "drift_1200": [4.3, 1107.3]}
 {"seq": "B1", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 96.493, "ate_pct": 8.7, "rot_med_deg": 42.18, "path_mm": 1108.7, "drift_300": [24.8, 276.0], "drift_1200": [96.5, 1107.3]}
+{"seq": "B1", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 18.58, "ate_pct": 1.68, "rot_med_deg": 1.32, "path_mm": 1108.7, "drift_300": [4.3, 276.0], "drift_1200": [18.5, 1107.3]}
 {"seq": "B1", "tag": "vggt", "tracked": 0.201, "ate_mm": 101.486, "ate_pct": 9.15, "rot_med_deg": 72.57, "path_mm": 1108.7, "drift_300": [47.9, 276.0], "drift_1200": [101.4, 1107.3]}
 {"seq": "B1", "tag": "xfeat-lg_ba", "tracked": 0.789, "ate_mm": 93.391, "ate_pct": 8.42, "rot_med_deg": 14.84, "path_mm": 1108.7, "drift_300": [29.8, 282.5], "drift_1200": null}
 {"seq": "B1", "tag": "xfeat-lg_dark_ba", "tracked": 0.05661948376353039, "drift_300": null, "drift_1200": null}
 {"seq": "B2", "tag": "static", "tracked": 1.0, "ate_mm": 102.891, "ate_pct": 9.25, "path_mm": 1112.0, "drift_300": [50.0, 276.9], "drift_1200": [102.8, 1110.6]}
 {"seq": "B2", "tag": "colmap", "tracked": 0.04412989175686927, "drift_300": null, "drift_1200": null}
 {"seq": "B2", "tag": "droid", "tracked": 1.0, "ate_mm": 3.676, "ate_pct": 0.33, "rot_med_deg": 0.56, "path_mm": 1112.0, "drift_300": [0.5, 276.9], "drift_1200": [3.7, 1110.6]}
+{"seq": "B2", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 96.933, "ate_pct": 8.72, "rot_med_deg": 24.79, "path_mm": 1112.0, "drift_300": [25.1, 276.9], "drift_1200": [96.9, 1110.6]}
+{"seq": "B2", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 17.048, "ate_pct": 1.53, "rot_med_deg": 3.24, "path_mm": 1112.0, "drift_300": [4.1, 276.9], "drift_1200": [17.0, 1110.6]}
 {"seq": "B2", "tag": "vggt", "tracked": 0.201, "ate_mm": 101.519, "ate_pct": 9.13, "rot_med_deg": 71.68, "path_mm": 1112.0, "drift_300": [48.2, 276.9], "drift_1200": [101.3, 1110.6]}
 {"seq": "B2", "tag": "xfeat-lg_ba", "tracked": 0.789, "ate_mm": 93.458, "ate_pct": 8.4, "rot_med_deg": 18.37, "path_mm": 1112.0, "drift_300": [19.7, 283.0], "drift_1200": null}
 {"seq": "B2", "tag": "xfeat-lg_dark_ba", "tracked": 0.06661115736885928, "drift_300": null, "drift_1200": null}
 {"seq": "B3", "tag": "static", "tracked": 1.0, "ate_mm": 103.645, "ate_pct": 9.3, "path_mm": 1114.6, "drift_300": [50.0, 277.5], "drift_1200": [103.6, 1113.2]}
 {"seq": "B3", "tag": "colmap", "tracked": 0.03913405495420483, "drift_300": null, "drift_1200": null}
 {"seq": "B3", "tag": "droid", "tracked": 1.0, "ate_mm": 3.888, "ate_pct": 0.35, "rot_med_deg": 0.34, "path_mm": 1114.6, "drift_300": [0.4, 277.5], "drift_1200": [3.9, 1113.2]}
+{"seq": "B3", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 103.114, "ate_pct": 9.25, "rot_med_deg": 59.07, "path_mm": 1114.6, "drift_300": [32.5, 277.5], "drift_1200": [103.1, 1113.2]}
+{"seq": "B3", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 18.57, "ate_pct": 1.67, "rot_med_deg": 1.27, "path_mm": 1114.6, "drift_300": [2.9, 277.5], "drift_1200": [18.5, 1113.2]}
 {"seq": "B3", "tag": "vggt", "tracked": 0.201, "ate_mm": 100.69, "ate_pct": 9.03, "rot_med_deg": 64.98, "path_mm": 1114.6, "drift_300": [49.0, 277.5], "drift_1200": [100.6, 1113.2]}
 {"seq": "B3", "tag": "xfeat-lg_ba", "tracked": 0.794, "ate_mm": 93.847, "ate_pct": 8.42, "rot_med_deg": 21.84, "path_mm": 1114.6, "drift_300": [27.3, 285.2], "drift_1200": null}
 {"seq": "B4", "tag": "static", "tracked": 1.0, "ate_mm": 103.096, "ate_pct": 9.26, "path_mm": 1113.3, "drift_300": [50.4, 277.2], "drift_1200": [103.1, 1112.0]}
 {"seq": "B4", "tag": "colmap", "tracked": 0.03663613655287261, "drift_300": null, "drift_1200": null}
 {"seq": "B4", "tag": "droid", "tracked": 1.0, "ate_mm": 3.774, "ate_pct": 0.34, "rot_med_deg": 0.44, "path_mm": 1113.3, "drift_300": [0.6, 277.2], "drift_1200": [3.8, 1112.0]}
+{"seq": "B4", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 90.854, "ate_pct": 8.16, "rot_med_deg": 23.85, "path_mm": 1113.3, "drift_300": [22.3, 277.2], "drift_1200": [90.8, 1112.0]}
+{"seq": "B4", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 22.127, "ate_pct": 1.99, "rot_med_deg": 4.46, "path_mm": 1113.3, "drift_300": [5.7, 277.2], "drift_1200": [22.1, 1112.0]}
 {"seq": "B4", "tag": "vggt", "tracked": 0.201, "ate_mm": 101.624, "ate_pct": 9.13, "rot_med_deg": 85.38, "path_mm": 1113.3, "drift_300": [49.7, 277.2], "drift_1200": [101.5, 1112.0]}
 {"seq": "B4", "tag": "xfeat-lg_ba", "tracked": 0.79, "ate_mm": 90.246, "ate_pct": 8.11, "rot_med_deg": 18.38, "path_mm": 1113.3, "drift_300": [34.5, 284.5], "drift_1200": null}
 {"seq": "B4", "tag": "xfeat-lg_dark_ba", "tracked": 0.05745212323064113, "drift_300": null, "drift_1200": null}
 {"seq": "B5", "tag": "static", "tracked": 1.0, "ate_mm": 103.32, "ate_pct": 9.25, "path_mm": 1117.6, "drift_300": [50.2, 278.2], "drift_1200": [103.3, 1116.2]}
 {"seq": "B5", "tag": "colmap", "tracked": 0.038301415487094086, "drift_300": null, "drift_1200": null}
 {"seq": "B5", "tag": "droid", "tracked": 1.0, "ate_mm": 2.847, "ate_pct": 0.25, "rot_med_deg": 0.41, "path_mm": 1117.6, "drift_300": [0.5, 278.2], "drift_1200": [2.8, 1116.2]}
+{"seq": "B5", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 96.309, "ate_pct": 8.62, "rot_med_deg": 38.63, "path_mm": 1117.6, "drift_300": [25.7, 278.2], "drift_1200": [96.3, 1116.2]}
+{"seq": "B5", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 18.652, "ate_pct": 1.67, "rot_med_deg": 2.61, "path_mm": 1117.6, "drift_300": [3.6, 278.2], "drift_1200": [18.6, 1116.2]}
 {"seq": "B5", "tag": "vggt", "tracked": 0.201, "ate_mm": 102.193, "ate_pct": 9.14, "rot_med_deg": 68.03, "path_mm": 1117.6, "drift_300": [48.1, 278.2], "drift_1200": [102.1, 1116.2]}
 {"seq": "B5", "tag": "xfeat-lg_ba", "tracked": 0.789, "ate_mm": 90.46, "ate_pct": 8.09, "rot_med_deg": 13.76, "path_mm": 1117.6, "drift_300": [32.8, 284.3], "drift_1200": null}
 {"seq": "B5", "tag": "xfeat-lg_dark_ba", "tracked": 0.058284762697751874, "drift_300": null, "drift_1200": null}
@@ -32,18 +41,23 @@
 {"seq": "O1", "tag": "colmap", "tracked": 0.033277870216306155, "drift_300": null, "drift_1200": null}
 {"seq": "O1", "tag": "droid", "tracked": 1.0, "ate_mm": 2.289, "ate_pct": 0.43, "rot_med_deg": 0.25, "path_mm": 538.2, "drift_300": [1.1, 268.1], "drift_1200": null}
 {"seq": "O1", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 33.292, "ate_pct": 6.19, "rot_med_deg": 8.13, "path_mm": 538.2, "drift_300": [15.2, 268.1], "drift_1200": null}
+{"seq": "O1", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 8.546, "ate_pct": 1.59, "rot_med_deg": 0.73, "path_mm": 538.2, "drift_300": [4.0, 268.1], "drift_1200": null}
 {"seq": "O1", "tag": "vggt", "tracked": 0.334, "ate_mm": 69.553, "ate_pct": 12.92, "rot_med_deg": 55.98, "path_mm": 538.2, "drift_300": [45.2, 268.1], "drift_1200": null}
 {"seq": "O1", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 59.561, "ate_pct": 11.07, "rot_med_deg": 9.51, "path_mm": 538.2, "drift_300": [18.6, 268.1], "drift_1200": null}
 {"seq": "O1", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 67.705, "ate_pct": 12.58, "rot_med_deg": 22.91, "path_mm": 538.2, "drift_300": [27.9, 268.1], "drift_1200": null}
 {"seq": "O2", "tag": "static", "tracked": 1.0, "ate_mm": 69.699, "ate_pct": 12.93, "path_mm": 539.2, "drift_300": [46.0, 268.6], "drift_1200": null}
 {"seq": "O2", "tag": "colmap", "tracked": 0.12479201331114809, "drift_300": null, "drift_1200": null}
 {"seq": "O2", "tag": "droid", "tracked": 1.0, "ate_mm": 1.652, "ate_pct": 0.31, "rot_med_deg": 0.29, "path_mm": 539.2, "drift_300": [0.7, 268.6], "drift_1200": null}
+{"seq": "O2", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 28.224, "ate_pct": 5.23, "rot_med_deg": 6.76, "path_mm": 539.2, "drift_300": [14.7, 268.6], "drift_1200": null}
+{"seq": "O2", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 8.688, "ate_pct": 1.61, "rot_med_deg": 0.7, "path_mm": 539.2, "drift_300": [3.7, 268.6], "drift_1200": null}
 {"seq": "O2", "tag": "vggt", "tracked": 0.334, "ate_mm": 68.067, "ate_pct": 12.62, "rot_med_deg": 58.11, "path_mm": 539.2, "drift_300": [42.9, 268.6], "drift_1200": null}
 {"seq": "O2", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 61.554, "ate_pct": 11.42, "rot_med_deg": 7.66, "path_mm": 539.2, "drift_300": [14.8, 268.6], "drift_1200": null}
 {"seq": "O2", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 63.965, "ate_pct": 11.86, "rot_med_deg": 19.03, "path_mm": 539.2, "drift_300": [26.2, 268.6], "drift_1200": null}
 {"seq": "O3", "tag": "static", "tracked": 1.0, "ate_mm": 69.927, "ate_pct": 12.83, "path_mm": 545.2, "drift_300": [46.2, 271.6], "drift_1200": null}
 {"seq": "O3", "tag": "colmap", "tracked": 0.11314475873544093, "drift_300": null, "drift_1200": null}
 {"seq": "O3", "tag": "droid", "tracked": 1.0, "ate_mm": 1.913, "ate_pct": 0.35, "rot_med_deg": 0.21, "path_mm": 545.2, "drift_300": [0.8, 271.6], "drift_1200": null}
+{"seq": "O3", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 45.223, "ate_pct": 8.29, "rot_med_deg": 11.08, "path_mm": 545.2, "drift_300": [19.5, 271.6], "drift_1200": null}
+{"seq": "O3", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 7.889, "ate_pct": 1.45, "rot_med_deg": 0.93, "path_mm": 545.2, "drift_300": [3.4, 271.6], "drift_1200": null}
 {"seq": "O3", "tag": "vggt", "tracked": 0.334, "ate_mm": 67.718, "ate_pct": 12.42, "rot_med_deg": 62.74, "path_mm": 545.2, "drift_300": [45.9, 271.6], "drift_1200": null}
 {"seq": "O3", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 60.58, "ate_pct": 11.11, "rot_med_deg": 16.95, "path_mm": 545.2, "drift_300": [16.7, 271.6], "drift_1200": null}
 {"seq": "O3", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 66.649, "ate_pct": 12.22, "rot_med_deg": 30.23, "path_mm": 545.2, "drift_300": [29.4, 271.6], "drift_1200": null}
@@ -51,6 +65,7 @@
 {"seq": "S1", "tag": "colmap", "tracked": 0.414654454621149, "drift_300": null, "drift_1200": null}
 {"seq": "S1", "tag": "droid", "tracked": 1.0, "ate_mm": 7.195, "ate_pct": 0.69, "rot_med_deg": 0.34, "path_mm": 1042.4, "drift_300": [0.8, 259.8], "drift_1200": [7.2, 1041.5]}
 {"seq": "S1", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 97.782, "ate_pct": 9.38, "rot_med_deg": 41.44, "path_mm": 1042.4, "drift_300": [15.9, 259.8], "drift_1200": [97.7, 1041.5]}
+{"seq": "S1", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 23.779, "ate_pct": 2.28, "rot_med_deg": 1.05, "path_mm": 1042.4, "drift_300": [2.2, 259.8], "drift_1200": [23.8, 1041.5]}
 {"seq": "S1", "tag": "mast3r-slam", "tracked": 0.042464612822647796, "drift_300": null, "drift_1200": null}
 {"seq": "S1", "tag": "vggt", "tracked": 0.201, "ate_mm": 102.801, "ate_pct": 9.86, "rot_med_deg": 75.32, "path_mm": 1042.4, "drift_300": [53.3, 259.8], "drift_1200": [102.7, 1041.5]}
 {"seq": "S1", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 96.646, "ate_pct": 9.27, "rot_med_deg": 7.84, "path_mm": 1042.4, "drift_300": [17.6, 259.8], "drift_1200": [96.6, 1041.5]}
@@ -59,6 +74,7 @@
 {"seq": "S2", "tag": "colmap", "tracked": 0.21398834304746045, "drift_300": null, "drift_1200": null}
 {"seq": "S2", "tag": "droid", "tracked": 1.0, "ate_mm": 7.009, "ate_pct": 0.69, "rot_med_deg": 0.57, "path_mm": 1010.0, "drift_300": [0.9, 251.8], "drift_1200": [7.0, 1009.3]}
 {"seq": "S2", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 80.738, "ate_pct": 7.99, "rot_med_deg": 13.71, "path_mm": 1010.0, "drift_300": [19.9, 251.8], "drift_1200": [80.6, 1009.3]}
+{"seq": "S2", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 23.71, "ate_pct": 2.35, "rot_med_deg": 1.49, "path_mm": 1010.0, "drift_300": [2.2, 251.8], "drift_1200": [23.7, 1009.3]}
 {"seq": "S2", "tag": "mast3r-slam", "tracked": 0.004163197335553705, "drift_300": null, "drift_1200": null}
 {"seq": "S2", "tag": "vggt", "tracked": 0.201, "ate_mm": 99.347, "ate_pct": 9.84, "rot_med_deg": 69.9, "path_mm": 1010.0, "drift_300": [54.9, 251.8], "drift_1200": [99.1, 1009.3]}
 {"seq": "S2", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 95.868, "ate_pct": 9.49, "rot_med_deg": 8.27, "path_mm": 1010.0, "drift_300": [12.5, 251.8], "drift_1200": [95.8, 1009.3]}
@@ -67,6 +83,7 @@
 {"seq": "S3", "tag": "colmap", "tracked": 0.19567027477102414, "drift_300": null, "drift_1200": null}
 {"seq": "S3", "tag": "droid", "tracked": 1.0, "ate_mm": 8.953, "ate_pct": 0.86, "rot_med_deg": 0.43, "path_mm": 1043.4, "drift_300": [1.2, 260.0], "drift_1200": [8.9, 1042.6]}
 {"seq": "S3", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 103.14, "ate_pct": 9.88, "rot_med_deg": 59.68, "path_mm": 1043.4, "drift_300": [14.5, 260.0], "drift_1200": [103.1, 1042.6]}
+{"seq": "S3", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 27.625, "ate_pct": 2.65, "rot_med_deg": 2.16, "path_mm": 1043.4, "drift_300": [2.8, 260.0], "drift_1200": [27.6, 1042.6]}
 {"seq": "S3", "tag": "mast3r-slam", "tracked": 0.028309741881765195, "drift_300": null, "drift_1200": null}
 {"seq": "S3", "tag": "vggt", "tracked": 0.201, "ate_mm": 103.318, "ate_pct": 9.9, "rot_med_deg": 79.65, "path_mm": 1043.4, "drift_300": [53.6, 260.0], "drift_1200": [103.2, 1042.6]}
 {"seq": "S3", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 96.01, "ate_pct": 9.2, "rot_med_deg": 5.1, "path_mm": 1043.4, "drift_300": [15.8, 260.0], "drift_1200": [96.0, 1042.6]}
@@ -74,12 +91,16 @@
 {"seq": "S4", "tag": "static", "tracked": 1.0, "ate_mm": 103.394, "ate_pct": 9.78, "path_mm": 1057.1, "drift_300": [55.9, 263.4], "drift_1200": [103.4, 1056.2]}
 {"seq": "S4", "tag": "colmap", "tracked": 0.18817651956702747, "drift_300": null, "drift_1200": null}
 {"seq": "S4", "tag": "droid", "tracked": 1.0, "ate_mm": 7.435, "ate_pct": 0.7, "rot_med_deg": 0.62, "path_mm": 1057.1, "drift_300": [1.0, 263.4], "drift_1200": [7.4, 1056.2]}
+{"seq": "S4", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 87.623, "ate_pct": 8.29, "rot_med_deg": 23.06, "path_mm": 1057.1, "drift_300": [14.2, 263.4], "drift_1200": [87.5, 1056.2]}
+{"seq": "S4", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 27.703, "ate_pct": 2.62, "rot_med_deg": 0.96, "path_mm": 1057.1, "drift_300": [2.9, 263.4], "drift_1200": [27.7, 1056.2]}
 {"seq": "S4", "tag": "vggt", "tracked": 0.201, "ate_mm": 102.65, "ate_pct": 9.71, "rot_med_deg": 78.27, "path_mm": 1057.1, "drift_300": [55.8, 263.4], "drift_1200": [102.6, 1056.2]}
 {"seq": "S4", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 100.01, "ate_pct": 9.46, "rot_med_deg": 9.05, "path_mm": 1057.1, "drift_300": [18.7, 263.4], "drift_1200": [100.0, 1056.2]}
 {"seq": "S4", "tag": "xfeat-lg_dark_ba", "tracked": 0.7, "ate_mm": 71.879, "ate_pct": 6.8, "rot_med_deg": 24.33, "path_mm": 1057.1, "drift_300": [42.8, 265.9], "drift_1200": null}
 {"seq": "S5", "tag": "static", "tracked": 1.0, "ate_mm": 103.529, "ate_pct": 9.8, "path_mm": 1056.4, "drift_300": [55.4, 263.2], "drift_1200": [103.5, 1055.5]}
 {"seq": "S5", "tag": "colmap", "tracked": 0.28642797668609493, "drift_300": null, "drift_1200": null}
 {"seq": "S5", "tag": "droid", "tracked": 1.0, "ate_mm": 9.46, "ate_pct": 0.9, "rot_med_deg": 0.48, "path_mm": 1056.4, "drift_300": [1.0, 263.2], "drift_1200": [9.4, 1055.5]}
+{"seq": "S5", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 70.988, "ate_pct": 6.72, "rot_med_deg": 16.21, "path_mm": 1056.4, "drift_300": [7.5, 263.2], "drift_1200": [70.9, 1055.5]}
+{"seq": "S5", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 21.974, "ate_pct": 2.08, "rot_med_deg": 1.82, "path_mm": 1056.4, "drift_300": [2.1, 263.2], "drift_1200": [21.9, 1055.5]}
 {"seq": "S5", "tag": "vggt", "tracked": 0.201, "ate_mm": 103.529, "ate_pct": 9.8, "rot_med_deg": 79.89, "path_mm": 1056.4, "drift_300": [55.4, 263.2], "drift_1200": [103.4, 1055.5]}
 {"seq": "S5", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 99.165, "ate_pct": 9.39, "rot_med_deg": 13.65, "path_mm": 1056.4, "drift_300": [19.3, 263.2], "drift_1200": [99.1, 1055.5]}
 {"seq": "S5", "tag": "xfeat-lg_dark_ba", "tracked": 0.697, "ate_mm": 72.956, "ate_pct": 6.91, "rot_med_deg": 17.89, "path_mm": 1056.4, "drift_300": [42.7, 266.3], "drift_1200": null}

@@ -18,6 +18,7 @@ from geometry import align_to
 COL = {"droid": "#257de0", "xfeat-lg_ba": "#f47230", "vggt": "#00b894", "colmap": "#f2a600", "gt": "#222222", "static": "#9c9c9c"}
 NAME = {"droid": "DROID-SLAM", "xfeat-lg_ba": "XFeat-LG VO + BA", "vggt": "VGGT", "colmap": "COLMAP", "static": "static camera"}
 LEVELS = ["clean", "dim", "dark", "darker"]
+LS = {"clean": "-", "dim": "-.", "dark": "--", "darker": (0, (1, 1.5))}  # line style per light level
 OUT = "odometry/results"
 plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#9c9c9c", "axes.grid": True,
                      "grid.color": "#e6e6e6", "grid.linewidth": 0.6, "legend.frameon": False})
@@ -58,7 +59,7 @@ for ax, (ds, seq, title, tags) in zip(axs, panels):
         A[ok] = align_to(T[ok], np.load(d + "/poses.npy")[ok])[0][:, :3, 3]
         a = (A - c) @ P
         b, lv = base_and_level(t)
-        ax.plot(a[:, 0], a[:, 1], color=COL[b], lw=1.6, ls="-" if lv == "clean" else "--", label=f"{NAME[b]}, {lv}", zorder=2)
+        ax.plot(a[:, 0], a[:, 1], color=COL[b], lw=1.6, ls=LS[lv], label=f"{NAME[b]}, {lv}", zorder=2)
     ax.set_title(title, loc="left", fontsize=10)
     ax.set_aspect("equal", "datalim")
     ax.set_xlabel("mm")
@@ -101,9 +102,11 @@ for ax, ds, title in [(axs[1], "simcol", "SimCol3D: drift vs window length"), (a
             continue
         pts = np.array(pts)
         b, lv = base_and_level(t)
-        ls = ":" if t == "static" else ("-" if lv == "clean" else "--")
+        ls = ":" if t == "static" else LS[lv]
         ax.plot(pts[:, 1] / 1000, pts[:, 0], color=COL[b], ls=ls, lw=2 if t != "static" else 1.4, marker="o", ms=5,
                 label=NAME[b] + ("" if lv == "clean" or t == "static" else f", {lv}"))
+        if b == "droid":
+            ax.annotate(lv, (pts[-1, 1] / 1000, pts[-1, 0]), xytext=(5, 0), textcoords="offset points", va="center", fontsize=8, color="#444444")
     ax.set_xlabel("window path length, m")
     ax.set_ylabel("ATE in window, mm")
     ax.set_title(title, loc="left", fontsize=10)
