@@ -3,6 +3,7 @@
 {"seq": "cecum_t1_a", "tag": "droid", "tracked": 1.0, "ate_mm": 0.358, "ate_pct": 0.65, "rot_med_deg": 0.09, "path_mm": 54.7}
 {"seq": "cecum_t1_a", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 0.402, "ate_pct": 0.73, "rot_med_deg": 0.41, "path_mm": 54.7}
 {"seq": "cecum_t1_a", "tag": "droid_darker", "tracked": 1.0, "ate_mm": 1.255, "ate_pct": 2.29, "rot_med_deg": 1.14, "path_mm": 54.7}
+{"seq": "cecum_t1_a", "tag": "droid_darker_enh", "tracked": 1.0, "ate_mm": 2.438, "ate_pct": 4.46, "rot_med_deg": 2.15, "path_mm": 54.7}
 {"seq": "cecum_t1_a", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 0.275, "ate_pct": 0.5, "rot_med_deg": 0.11, "path_mm": 54.7}
 {"seq": "cecum_t1_a", "tag": "mast3r-slam", "tracked": 0.021739130434782608}
 {"seq": "cecum_t1_a", "tag": "vggt", "tracked": 1.0, "ate_mm": 11.894, "ate_pct": 21.74, "rot_med_deg": 1.56, "path_mm": 54.7}
@@ -10,12 +11,14 @@
 {"seq": "cecum_t1_a", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 1.708, "ate_pct": 3.12, "rot_med_deg": 0.97, "path_mm": 54.7}
 {"seq": "cecum_t1_a", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 3.882, "ate_pct": 7.1, "rot_med_deg": 2.38, "path_mm": 54.7}
 {"seq": "cecum_t1_a", "tag": "xfeat-lg_darker_ba", "tracked": 0.021739130434782608}
+{"seq": "cecum_t1_a", "tag": "xfeat-lg_darker_enh_ba", "tracked": 0.010869565217391304}
 {"seq": "cecum_t1_a", "tag": "xfeat-lg_dim_ba", "tracked": 1.0, "ate_mm": 2.374, "ate_pct": 4.34, "rot_med_deg": 1.48, "path_mm": 54.7}
 {"seq": "cecum_t4_a", "tag": "static", "tracked": 1.0, "ate_mm": 8.912, "ate_pct": 11.62, "path_mm": 76.7}
 {"seq": "cecum_t4_a", "tag": "colmap", "tracked": 0.004301075268817204}
 {"seq": "cecum_t4_a", "tag": "droid", "tracked": 1.0, "ate_mm": 0.38, "ate_pct": 0.5, "rot_med_deg": 0.5, "path_mm": 76.7}
 {"seq": "cecum_t4_a", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 0.474, "ate_pct": 0.62, "rot_med_deg": 0.61, "path_mm": 76.7}
 {"seq": "cecum_t4_a", "tag": "droid_darker", "tracked": 1.0, "ate_mm": 1.251, "ate_pct": 1.63, "rot_med_deg": 0.79, "path_mm": 76.7}
+{"seq": "cecum_t4_a", "tag": "droid_darker_enh", "tracked": 1.0, "ate_mm": 8.647, "ate_pct": 11.27, "rot_med_deg": 6.75, "path_mm": 76.7}
 {"seq": "cecum_t4_a", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 0.445, "ate_pct": 0.58, "rot_med_deg": 0.55, "path_mm": 76.7}
 {"seq": "cecum_t4_a", "tag": "mast3r-slam", "tracked": 0.01935483870967742}
 {"seq": "cecum_t4_a", "tag": "vggt", "tracked": 0.501, "ate_mm": 4.459, "ate_pct": 5.81, "rot_med_deg": 6.68, "path_mm": 76.7}
@@ -23,12 +26,14 @@
 {"seq": "cecum_t4_a", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 8.845, "ate_pct": 11.53, "rot_med_deg": 5.46, "path_mm": 76.7}
 {"seq": "cecum_t4_a", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 8.904, "ate_pct": 11.61, "rot_med_deg": 6.01, "path_mm": 76.7}
 {"seq": "cecum_t4_a", "tag": "xfeat-lg_darker_ba", "tracked": 1.0, "ate_mm": 8.909, "ate_pct": 11.61, "rot_med_deg": 6.95, "path_mm": 76.7}
+{"seq": "cecum_t4_a", "tag": "xfeat-lg_darker_enh_ba", "tracked": 1.0, "ate_mm": 8.899, "ate_pct": 11.6, "rot_med_deg": 7.57, "path_mm": 76.7}
 {"seq": "cecum_t4_a", "tag": "xfeat-lg_dim_ba", "tracked": 1.0, "ate_mm": 8.903, "ate_pct": 11.61, "rot_med_deg": 5.89, "path_mm": 76.7}
 {"seq": "desc_t4_a", "tag": "static", "tracked": 1.0, "ate_mm": 6.284, "ate_pct": 25.34, "path_mm": 24.8}
 {"seq": "desc_t4_a", "tag": "colmap", "tracked": 1.0, "ate_mm": 0.215, "ate_pct": 0.87, "rot_med_deg": 0.51, "path_mm": 24.8}
 {"seq": "desc_t4_a", "tag": "droid", "tracked": 1.0, "ate_mm": 0.251, "ate_pct": 1.01, "rot_med_deg": 0.42, "path_mm": 24.8}
 {"seq": "desc_t4_a", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 0.273, "ate_pct": 1.1, "rot_med_deg": 0.35, "path_mm": 24.8}
 {"seq": "desc_t4_a", "tag": "droid_darker", "tracked": 1.0, "ate_mm": 0.305, "ate_pct": 1.23, "rot_med_deg": 0.52, "path_mm": 24.8}
+{"seq": "desc_t4_a", "tag": "droid_darker_enh", "tracked": 1.0, "ate_mm": 0.271, "ate_pct": 1.09, "rot_med_deg": 0.46, "path_mm": 24.8}
 {"seq": "desc_t4_a", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 0.249, "ate_pct": 1.01, "rot_med_deg": 0.4, "path_mm": 24.8}
 {"seq": "desc_t4_a", "tag": "mast3r-slam", "tracked": 0.02702702702702703}
 {"seq": "desc_t4_a", "tag": "vggt", "tracked": 1.0, "ate_mm": 1.835, "ate_pct": 7.4, "rot_med_deg": 2.31, "path_mm": 24.8}
@@ -36,12 +41,14 @@
 {"seq": "desc_t4_a", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 0.327, "ate_pct": 1.32, "rot_med_deg": 0.5, "path_mm": 24.8}
 {"seq": "desc_t4_a", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 0.425, "ate_pct": 1.71, "rot_med_deg": 0.54, "path_mm": 24.8}
 {"seq": "desc_t4_a", "tag": "xfeat-lg_darker_ba", "tracked": 1.0, "ate_mm": 1.931, "ate_pct": 7.79, "rot_med_deg": 1.74, "path_mm": 24.8}
+{"seq": "desc_t4_a", "tag": "xfeat-lg_darker_enh_ba", "tracked": 1.0, "ate_mm": 4.665, "ate_pct": 18.81, "rot_med_deg": 8.36, "path_mm": 24.8}
 {"seq": "desc_t4_a", "tag": "xfeat-lg_dim_ba", "tracked": 1.0, "ate_mm": 0.64, "ate_pct": 2.58, "rot_med_deg": 0.49, "path_mm": 24.8}
 {"seq": "sigmoid_t1_a", "tag": "static", "tracked": 1.0, "ate_mm": 8.849, "ate_pct": 16.64, "path_mm": 53.2}
 {"seq": "sigmoid_t1_a", "tag": "colmap", "tracked": 0.597, "ate_mm": 0.347, "ate_pct": 0.65, "rot_med_deg": 0.17, "path_mm": 53.2}
 {"seq": "sigmoid_t1_a", "tag": "droid", "tracked": 1.0, "ate_mm": 0.432, "ate_pct": 0.81, "rot_med_deg": 0.18, "path_mm": 53.2}
 {"seq": "sigmoid_t1_a", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 0.593, "ate_pct": 1.12, "rot_med_deg": 0.48, "path_mm": 53.2}
 {"seq": "sigmoid_t1_a", "tag": "droid_darker", "tracked": 1.0, "ate_mm": 0.993, "ate_pct": 1.87, "rot_med_deg": 1.24, "path_mm": 53.2}
+{"seq": "sigmoid_t1_a", "tag": "droid_darker_enh", "tracked": 1.0, "ate_mm": 1.575, "ate_pct": 2.96, "rot_med_deg": 2.5, "path_mm": 53.2}
 {"seq": "sigmoid_t1_a", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 0.423, "ate_pct": 0.8, "rot_med_deg": 0.31, "path_mm": 53.2}
 {"seq": "sigmoid_t1_a", "tag": "mast3r-slam", "tracked": 0.004285714285714286}
 {"seq": "sigmoid_t1_a", "tag": "vggt", "tracked": 0.334, "ate_mm": 2.503, "ate_pct": 4.71, "rot_med_deg": 1.23, "path_mm": 53.2}
@@ -49,12 +56,14 @@
 {"seq": "sigmoid_t1_a", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 4.889, "ate_pct": 9.19, "rot_med_deg": 0.95, "path_mm": 53.2}
 {"seq": "sigmoid_t1_a", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 8.58, "ate_pct": 16.14, "rot_med_deg": 3.3, "path_mm": 53.2}
 {"seq": "sigmoid_t1_a", "tag": "xfeat-lg_darker_ba", "tracked": 0.04857142857142857}
+{"seq": "sigmoid_t1_a", "tag": "xfeat-lg_darker_enh_ba", "tracked": 0.002857142857142857}
 {"seq": "sigmoid_t1_a", "tag": "xfeat-lg_dim_ba", "tracked": 1.0, "ate_mm": 2.272, "ate_pct": 4.27, "rot_med_deg": 1.45, "path_mm": 53.2}
 {"seq": "sigmoid_t2_a", "tag": "static", "tracked": 1.0, "ate_mm": 11.068, "ate_pct": 25.42, "path_mm": 43.5}
 {"seq": "sigmoid_t2_a", "tag": "colmap", "tracked": 0.0}
 {"seq": "sigmoid_t2_a", "tag": "droid", "tracked": 1.0, "ate_mm": 0.589, "ate_pct": 1.35, "rot_med_deg": 0.21, "path_mm": 43.5}
 {"seq": "sigmoid_t2_a", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 0.673, "ate_pct": 1.54, "rot_med_deg": 0.3, "path_mm": 43.5}
 {"seq": "sigmoid_t2_a", "tag": "droid_darker", "tracked": 1.0, "ate_mm": 0.695, "ate_pct": 1.6, "rot_med_deg": 0.33, "path_mm": 43.5}
+{"seq": "sigmoid_t2_a", "tag": "droid_darker_enh", "tracked": 1.0, "ate_mm": 0.369, "ate_pct": 0.85, "rot_med_deg": 0.48, "path_mm": 43.5}
 {"seq": "sigmoid_t2_a", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 0.632, "ate_pct": 1.45, "rot_med_deg": 0.25, "path_mm": 43.5}
 {"seq": "sigmoid_t2_a", "tag": "mast3r-slam", "tracked": 0.009727626459143969}
 {"seq": "sigmoid_t2_a", "tag": "vggt", "tracked": 0.5, "ate_mm": 2.528, "ate_pct": 5.81, "rot_med_deg": 1.17, "path_mm": 43.5}
@@ -62,12 +71,14 @@
 {"seq": "sigmoid_t2_a", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 0.679, "ate_pct": 1.56, "rot_med_deg": 0.27, "path_mm": 43.5}
 {"seq": "sigmoid_t2_a", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 0.715, "ate_pct": 1.64, "rot_med_deg": 0.46, "path_mm": 43.5}
 {"seq": "sigmoid_t2_a", "tag": "xfeat-lg_darker_ba", "tracked": 1.0, "ate_mm": 1.992, "ate_pct": 4.58, "rot_med_deg": 2.24, "path_mm": 43.5}
+{"seq": "sigmoid_t2_a", "tag": "xfeat-lg_darker_enh_ba", "tracked": 0.994, "ate_mm": 3.885, "ate_pct": 8.92, "rot_med_deg": 2.18, "path_mm": 43.5}
 {"seq": "sigmoid_t2_a", "tag": "xfeat-lg_dim_ba", "tracked": 1.0, "ate_mm": 0.706, "ate_pct": 1.62, "rot_med_deg": 0.37, "path_mm": 43.5}
 {"seq": "trans_t1_a", "tag": "static", "tracked": 1.0, "ate_mm": 8.237, "ate_pct": 29.45, "path_mm": 28.0}
 {"seq": "trans_t1_a", "tag": "colmap", "tracked": 0.04918032786885246}
 {"seq": "trans_t1_a", "tag": "droid", "tracked": 1.0, "ate_mm": 0.178, "ate_pct": 0.64, "rot_med_deg": 0.05, "path_mm": 28.0}
 {"seq": "trans_t1_a", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 0.19, "ate_pct": 0.68, "rot_med_deg": 0.18, "path_mm": 28.0}
 {"seq": "trans_t1_a", "tag": "droid_darker", "tracked": 1.0, "ate_mm": 0.357, "ate_pct": 1.28, "rot_med_deg": 0.26, "path_mm": 28.0}
+{"seq": "trans_t1_a", "tag": "droid_darker_enh", "tracked": 1.0, "ate_mm": 0.467, "ate_pct": 1.67, "rot_med_deg": 0.38, "path_mm": 28.0}
 {"seq": "trans_t1_a", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 0.187, "ate_pct": 0.67, "rot_med_deg": 0.07, "path_mm": 28.0}
 {"seq": "trans_t1_a", "tag": "mast3r-slam", "tracked": 0.04918032786885246}
 {"seq": "trans_t1_a", "tag": "vggt", "tracked": 1.0, "ate_mm": 2.058, "ate_pct": 7.36, "rot_med_deg": 0.66, "path_mm": 28.0}
@@ -75,12 +86,14 @@
 {"seq": "trans_t1_a", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 0.264, "ate_pct": 0.94, "rot_med_deg": 0.21, "path_mm": 28.0}
 {"seq": "trans_t1_a", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 0.542, "ate_pct": 1.94, "rot_med_deg": 0.52, "path_mm": 28.0}
 {"seq": "trans_t1_a", "tag": "xfeat-lg_darker_ba", "tracked": 1.0, "ate_mm": 1.242, "ate_pct": 4.44, "rot_med_deg": 0.95, "path_mm": 28.0}
+{"seq": "trans_t1_a", "tag": "xfeat-lg_darker_enh_ba", "tracked": 1.0, "ate_mm": 1.433, "ate_pct": 5.12, "rot_med_deg": 1.35, "path_mm": 28.0}
 {"seq": "trans_t1_a", "tag": "xfeat-lg_dim_ba", "tracked": 1.0, "ate_mm": 0.251, "ate_pct": 0.9, "rot_med_deg": 0.24, "path_mm": 28.0}
 {"seq": "trans_t2_a", "tag": "static", "tracked": 1.0, "ate_mm": 16.865, "ate_pct": 32.13, "path_mm": 52.5}
 {"seq": "trans_t2_a", "tag": "colmap", "tracked": 1.0, "ate_mm": 0.677, "ate_pct": 1.29, "rot_med_deg": 0.08, "path_mm": 52.5}
 {"seq": "trans_t2_a", "tag": "droid", "tracked": 1.0, "ate_mm": 0.692, "ate_pct": 1.32, "rot_med_deg": 0.1, "path_mm": 52.5}
 {"seq": "trans_t2_a", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 0.766, "ate_pct": 1.46, "rot_med_deg": 0.18, "path_mm": 52.5}
 {"seq": "trans_t2_a", "tag": "droid_darker", "tracked": 1.0, "ate_mm": 0.781, "ate_pct": 1.49, "rot_med_deg": 0.24, "path_mm": 52.5}
+{"seq": "trans_t2_a", "tag": "droid_darker_enh", "tracked": 1.0, "ate_mm": 0.84, "ate_pct": 1.6, "rot_med_deg": 0.25, "path_mm": 52.5}
 {"seq": "trans_t2_a", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 0.708, "ate_pct": 1.35, "rot_med_deg": 0.11, "path_mm": 52.5}
 {"seq": "trans_t2_a", "tag": "mast3r-slam", "tracked": 0.02577319587628866}
 {"seq": "trans_t2_a", "tag": "vggt", "tracked": 1.0, "ate_mm": 6.676, "ate_pct": 12.72, "rot_med_deg": 1.43, "path_mm": 52.5}
@@ -88,12 +101,14 @@
 {"seq": "trans_t2_a", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 0.736, "ate_pct": 1.4, "rot_med_deg": 0.2, "path_mm": 52.5}
 {"seq": "trans_t2_a", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 0.678, "ate_pct": 1.29, "rot_med_deg": 0.41, "path_mm": 52.5}
 {"seq": "trans_t2_a", "tag": "xfeat-lg_darker_ba", "tracked": 1.0, "ate_mm": 2.674, "ate_pct": 5.1, "rot_med_deg": 1.17, "path_mm": 52.5}
+{"seq": "trans_t2_a", "tag": "xfeat-lg_darker_enh_ba", "tracked": 1.0, "ate_mm": 1.59, "ate_pct": 3.03, "rot_med_deg": 0.98, "path_mm": 52.5}
 {"seq": "trans_t2_a", "tag": "xfeat-lg_dim_ba", "tracked": 1.0, "ate_mm": 0.772, "ate_pct": 1.47, "rot_med_deg": 0.28, "path_mm": 52.5}
 {"seq": "trans_t3_a", "tag": "static", "tracked": 1.0, "ate_mm": 1.531, "ate_pct": 13.28, "path_mm": 11.5}
 {"seq": "trans_t3_a", "tag": "colmap", "tracked": 1.0, "ate_mm": 0.202, "ate_pct": 1.75, "rot_med_deg": 0.18, "path_mm": 11.5}
 {"seq": "trans_t3_a", "tag": "droid", "tracked": 1.0, "ate_mm": 0.194, "ate_pct": 1.68, "rot_med_deg": 0.09, "path_mm": 11.5}
 {"seq": "trans_t3_a", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 0.227, "ate_pct": 1.97, "rot_med_deg": 0.11, "path_mm": 11.5}
 {"seq": "trans_t3_a", "tag": "droid_darker", "tracked": 1.0, "ate_mm": 0.376, "ate_pct": 3.26, "rot_med_deg": 0.39, "path_mm": 11.5}
+{"seq": "trans_t3_a", "tag": "droid_darker_enh", "tracked": 1.0, "ate_mm": 0.88, "ate_pct": 7.64, "rot_med_deg": 0.83, "path_mm": 11.5}
 {"seq": "trans_t3_a", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 0.196, "ate_pct": 1.7, "rot_med_deg": 0.09, "path_mm": 11.5}
 {"seq": "trans_t3_a", "tag": "mast3r-slam", "tracked": 0.004}
 {"seq": "trans_t3_a", "tag": "vggt", "tracked": 1.0, "ate_mm": 1.0, "ate_pct": 8.67, "rot_med_deg": 1.02, "path_mm": 11.5}
@@ -101,12 +116,14 @@
 {"seq": "trans_t3_a", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 0.58, "ate_pct": 5.03, "rot_med_deg": 0.36, "path_mm": 11.5}
 {"seq": "trans_t3_a", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 1.369, "ate_pct": 11.88, "rot_med_deg": 1.65, "path_mm": 11.5}
 {"seq": "trans_t3_a", "tag": "xfeat-lg_darker_ba", "tracked": 1.0, "ate_mm": 1.178, "ate_pct": 10.22, "rot_med_deg": 0.98, "path_mm": 11.5}
+{"seq": "trans_t3_a", "tag": "xfeat-lg_darker_enh_ba", "tracked": 1.0, "ate_mm": 0.874, "ate_pct": 7.58, "rot_med_deg": 1.81, "path_mm": 11.5}
 {"seq": "trans_t3_a", "tag": "xfeat-lg_dim_ba", "tracked": 1.0, "ate_mm": 0.367, "ate_pct": 3.18, "rot_med_deg": 0.39, "path_mm": 11.5}
 {"seq": "trans_t4_b", "tag": "static", "tracked": 1.0, "ate_mm": 2.574, "ate_pct": 11.75, "path_mm": 21.9}
 {"seq": "trans_t4_b", "tag": "colmap", "tracked": 1.0, "ate_mm": 0.134, "ate_pct": 0.61, "rot_med_deg": 0.41, "path_mm": 21.9}
 {"seq": "trans_t4_b", "tag": "droid", "tracked": 1.0, "ate_mm": 0.119, "ate_pct": 0.54, "rot_med_deg": 0.34, "path_mm": 21.9}
 {"seq": "trans_t4_b", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 0.131, "ate_pct": 0.6, "rot_med_deg": 0.36, "path_mm": 21.9}
 {"seq": "trans_t4_b", "tag": "droid_darker", "tracked": 1.0, "ate_mm": 2.481, "ate_pct": 11.33, "rot_med_deg": 4.84, "path_mm": 21.9}
+{"seq": "trans_t4_b", "tag": "droid_darker_enh", "tracked": 1.0, "ate_mm": 2.557, "ate_pct": 11.67, "rot_med_deg": 3.99, "path_mm": 21.9}
 {"seq": "trans_t4_b", "tag": "droid_dim", "tracked": 1.0, "ate_mm": 0.11, "ate_pct": 0.5, "rot_med_deg": 0.37, "path_mm": 21.9}
 {"seq": "trans_t4_b", "tag": "mast3r-slam", "tracked": 0.0033500837520938024}
 {"seq": "trans_t4_b", "tag": "vggt", "tracked": 0.501, "ate_mm": 1.495, "ate_pct": 6.83, "rot_med_deg": 2.95, "path_mm": 21.9}
@@ -114,4 +131,5 @@
 {"seq": "trans_t4_b", "tag": "xfeat-lg_ba", "tracked": 1.0, "ate_mm": 2.486, "ate_pct": 11.35, "rot_med_deg": 2.03, "path_mm": 21.9}
 {"seq": "trans_t4_b", "tag": "xfeat-lg_dark_ba", "tracked": 1.0, "ate_mm": 2.499, "ate_pct": 11.41, "rot_med_deg": 2.29, "path_mm": 21.9}
 {"seq": "trans_t4_b", "tag": "xfeat-lg_darker_ba", "tracked": 1.0, "ate_mm": 2.531, "ate_pct": 11.55, "rot_med_deg": 2.26, "path_mm": 21.9}
+{"seq": "trans_t4_b", "tag": "xfeat-lg_darker_enh_ba", "tracked": 1.0, "ate_mm": 2.51, "ate_pct": 11.46, "rot_med_deg": 3.5, "path_mm": 21.9}
 {"seq": "trans_t4_b", "tag": "xfeat-lg_dim_ba", "tracked": 1.0, "ate_mm": 2.573, "ate_pct": 11.74, "rot_med_deg": 1.95, "path_mm": 21.9}

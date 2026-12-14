@@ -7,7 +7,7 @@ Low light is simulated on top of the real frames at four levels (`clean`, `dim`,
 | Part | Question | Main result |
 |---|---|---|
 | [feature_matching](feature_matching) | Which matcher keeps working on dark, smooth frames, and at what cost? | RoMa and LoFTR hold up best; SIFT and ORB fail from `dark` on |
-| [odometry](odometry) | Which method gives a usable camera trajectory, how fast does it drift, how fast does it run? | DROID-SLAM tracks every short sequence at every light level (0.8 → 1.6 % ATE); on 1 m trajectories drift grows from 6 mm (clean) to 22 mm (`dim`) per metre and tracking breaks at `dark` |
+| [odometry](odometry) | Which method gives a usable camera trajectory, how fast does it drift, how fast does it run, does low-light preprocessing help? | DROID-SLAM tracks every short sequence at every light level (0.8 → 1.6 % ATE); on 1 m trajectories drift grows from 6 mm (clean) to 22 mm (`dim`) per metre and tracking breaks at `dark`; auto-exposure + denoising does not fix it |
 | [gaussian_splatting](gaussian_splatting) | Can the wall be reconstructed in 3D from the video alone? | With DROID-SLAM poses and a monocular depth prior the surface is within about 6-7 mm, clean or dark |
 
 ![matches](docs/matching.jpg)

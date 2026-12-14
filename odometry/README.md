@@ -26,7 +26,7 @@ Light levels (`clean`, `dim`, `dark`, `darker`) are applied to every frame befor
 ```
 python data/prepare_c3vd.py; python data/prepare_simcol.py; python data/prepare_c3vdv2.py c1_full_t1_v1 c2_full_t1_v1
 python odometry/droid_poses.py --seqs trans_t1_a --level dark             # needs a DROID-SLAM checkout (--droid) with droid.pth
-python odometry/vo.py --seqs trans_t1_a --method xfeat-lg --level dark --ba
+python odometry/vo.py --seqs trans_t1_a --method xfeat-lg --level dark --ba             # --enhance: auto-exposure + denoise first
 python odometry/colmap_poses.py --seqs trans_t1_a
 python odometry/vggt_poses.py --seqs trans_t1_a
 python odometry/mast3r_slam_poses.py --seqs trans_t1_a                    # needs a MASt3R-SLAM checkout (--repo) with its checkpoints
@@ -93,6 +93,18 @@ Median ATE % over the 9 sequences, and in how many of them the method is trackin
 
 The video goes in and out of the colon, so the static camera is already close: ATE % of an 8 m path looks small even for a lost track. Drift in mm is the fairer number here.
 
+### Does cheap preprocessing bring tracking back?
+
+`--enhance` (`feature_matching/degrade.py: enhance`): after darkening, auto-exposure (scale the 99th brightness percentile to mid-grey) and non-local-means denoising with strength proportional to the gain; about 0.3 s per frame on the CPU.
+
+| run | without | with `--enhance` |
+|---|---|---|
+| DROID-SLAM, SimCol `dark`: median ATE %, tracking, drift per ≈1.07 m | 8.3 %, 2/13, 92 mm | 5.9 %, 4/13, 67 mm |
+| DROID-SLAM, C3VD `darker`: median ATE %, tracking | 1.6 %, 8/9 | 3.0 %, 6/9 |
+| XFeat-LG VO + BA, C3VD `darker`: median ATE %, tracking | 7.8 %, 4/9 | 8.9 %, 3/9 |
+
+It helps a little on the synthetic frames and hurts on the real phantom video: denoising strong enough for the amplified noise also wipes the fine wall texture the trackers rely on. Light that does not reach the sensor is not recovered by post-processing; tracking at `dark` needs more light, a better sensor or a learned low-light front end.
+
 ### Speed
 
 `sigmoid_t1_a` (700 frames, 800x640), one method at a time on one AMD MI300X.
@@ -112,4 +124,5 @@ The video goes in and out of the colon, so the static camera is already close: A
 - The classical VO (XFeat-LG) is light and fast but loses track on half of the hard sequences; bundle adjustment halves its error where it tracks (7.0 → 3.1 %). It does not survive real screening video (C3VDv2: bubbles, specular highlights, motion blur), since it has no relocalisation.
 - COLMAP is the most accurate when it registers the sequence, but registers too little of most endoscopy sequences.
 - VGGT and MASt3R-SLAM do not track on this data: VGGT is about as good as a static camera, MASt3R-SLAM creates 1-9 key frames per sequence and stops.
+- Auto-exposure plus denoising does not restore tracking: it helps slightly on synthetic frames and hurts on real ones.
 - Over 8 m of real video, even DROID drifts about 2-3 cm per 1-4 m of path.

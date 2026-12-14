@@ -2,7 +2,7 @@
 Matches -> two-view start -> triangulate key-frame depth -> PnP for every following frame.
   python odometry/vo.py --seqs trans_t1_a sigmoid_t1_a --method roma
 --level: darken the frames first (feature_matching/degrade.py LEVELS); --ba: bundle adjustment over key frames (ba.py).
-Writes data/prepared/c3vd/<seq>/poses_<tag>.npy, tag = method[_level][_ba] (c2w, arbitrary scale) and, if poses.npy (GT) exists, prints ATE (mm) and rotation error after Sim(3) alignment."""
+Writes data/prepared/c3vd/<seq>/poses_<tag>.npy, tag = method[_level][_enh][_ba] (c2w, arbitrary scale) and, if poses.npy (GT) exists, prints ATE (mm) and rotation error after Sim(3) alignment."""
 import argparse
 import json
 import os
@@ -27,9 +27,10 @@ ap.add_argument("--method", default="roma", choices=methods.NAMES)
 ap.add_argument("--flow", type=float, default=10, help="median pixel motion that makes a frame a new key frame")
 ap.add_argument("--level", default="clean", choices=list(degrade.LEVELS))
 ap.add_argument("--ba", action="store_true")
+ap.add_argument("--enhance", action="store_true", help="auto-exposure + denoise after darkening (degrade.enhance)")
 ap.add_argument("--ba-gaps", type=int, default=3, help="each key frame is matched to this many following key frames")
 a = ap.parse_args()
-tag = a.method + ("" if a.level == "clean" else "_" + a.level) + ("_ba" if a.ba else "")
+tag = a.method + ("" if a.level == "clean" else "_" + a.level) + ("_enh" if a.enhance else "") + ("_ba" if a.ba else "")
 match = methods.get(a.method, "cuda")
 
 
@@ -77,7 +78,7 @@ for seq in a.seqs:
     torch.cuda.reset_peak_memory_stats()
     K = np.array(json.load(open(d + "/camera.json"))["K"], np.float64)
     n = len(os.listdir(d + "/rgb"))
-    img = lambda i: degrade.level(cv2.imread(f"{d}/rgb/{i:04d}.png")[..., ::-1].copy(), a.level, seed=i)
+    img = lambda i: (degrade.enhance if a.enhance else lambda x: x)(degrade.level(cv2.imread(f"{d}/rgb/{i:04d}.png")[..., ::-1].copy(), a.level, seed=i))
     T, S = [np.eye(4) for _ in range(n)], {}  # S[frame] = (pixels, depth) samples in the arbitrary VO scale
     I0, flow = img(0), lambda p, q: float(np.median(np.linalg.norm(p - q, axis=1)))
     b, kfs = 1, [0]

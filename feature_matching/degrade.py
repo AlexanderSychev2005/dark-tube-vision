@@ -27,6 +27,18 @@ LEVELS = {  # darker and noisier; gain scales brightness, shot = photons at full
 }
 
 
+def enhance(img, target=0.45, h=7):
+    """Cheap low-light preprocessing: auto-exposure (scale so the 99th percentile of brightness sits at target*2), then
+    non-local-means denoising scaled to the amplified noise. img uint8 (H, W, 3) -> uint8."""
+    x = img.astype(np.float32)
+    g = min(target * 2 * 255 / max(np.percentile(x.mean(2), 99), 1.0), 16.0)
+    x = np.clip(x * g, 0, 255).astype(np.uint8)
+    import cv2
+
+    hh = min(h * g / 2, 35)  # noise grows with the gain, so does the filter strength
+    return cv2.fastNlMeansDenoisingColored(x, None, hh, hh, 5, 15) if g > 1.5 else x
+
+
 def level(img, name, seed=0):
     """degrade() with a named LEVELS preset; seed per frame so the noise differs between frames."""
     return img if name == "clean" else degrade(img, **LEVELS[name], seed=seed)

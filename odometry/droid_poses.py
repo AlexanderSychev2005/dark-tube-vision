@@ -17,6 +17,7 @@ ap.add_argument("--root", default="data/prepared/c3vd")
 ap.add_argument("--seqs", nargs="+", required=True)
 ap.add_argument("--droid", default="/shared-docker/DROID-SLAM")
 ap.add_argument("--level", default="clean")
+ap.add_argument("--enhance", action="store_true", help="auto-exposure + denoise after darkening (degrade.enhance)")
 a = ap.parse_args()
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "feature_matching"))
 import degrade  # noqa: E402
@@ -32,7 +33,8 @@ ARGS = dict(weights=a.droid + "/droid.pth", buffer=4096, disable_vis=True, beta=
 def stream(d, K, n, lvl):
     """demo.py image_stream: resize to ~384x512 area, crop to multiples of 8, scale intrinsics."""
     for t in range(n):
-        im = degrade.level(cv2.imread(f"{d}/rgb/{t:04d}.png"), lvl, seed=t)  # BGR is fine: degrade is per-pixel
+        im = degrade.level(cv2.imread(f"{d}/rgb/{t:04d}.png"), lvl, seed=t)  # BGR is fine: degrade and enhance are per-channel
+        im = degrade.enhance(im) if a.enhance else im
         h0, w0 = im.shape[:2]
         h1, w1 = int(h0 * np.sqrt(384 * 512 / (h0 * w0))), int(w0 * np.sqrt(384 * 512 / (h0 * w0)))
         im = cv2.resize(im, (w1, h1))[: h1 - h1 % 8, : w1 - w1 % 8]
@@ -59,7 +61,7 @@ for seq in a.seqs:
         del droid
         torch.cuda.empty_cache()
         continue
-    tag = "droid" + ("" if a.level == "clean" else "_" + a.level)
+    tag = "droid" + ("" if a.level == "clean" else "_" + a.level) + ("_enh" if a.enhance else "")
     T = np.tile(np.eye(4), (n, 1, 1))
     T[:, :3, 3], T[:, :3, :3] = traj[:, :3], Rotation.from_quat(traj[:, 3:]).as_matrix()
     np.save(f"{d}/poses_{tag}.npy", T)
