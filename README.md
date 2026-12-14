@@ -14,9 +14,11 @@ Low light is simulated on top of the real frames at four levels (`clean`, `dim`,
 *Same frame pair, clean and dark: SIFT finds almost nothing, RoMa keeps most matches correct (green = correct, red = wrong).*
 
 ![fly-through](docs/flythrough.gif)
-*3D Gaussian Splatting built from the video only (estimated poses, depth from a pretrained network); camera path through the real recording.*
+*3D Gaussian Splatting trained on darkened frames only (`dark` level), with DROID-SLAM poses and a monocular depth prior; C3VD `sigmoid_t1_a`. Left: the input the model saw; middle: its render brightened 4x for display; right: rendered depth.*
 
 ## Results at a glance
+
+![trajectories](odometry/results/trajectories.png)
 
 Camera trajectory, median ATE as % of path length after Sim(3) alignment ([details](odometry#results)):
 

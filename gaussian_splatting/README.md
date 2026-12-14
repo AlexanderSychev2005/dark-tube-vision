@@ -2,6 +2,8 @@
 
 ![fly-through](../docs/flythrough.gif)
 
+*3D Gaussian Splatting trained on darkened frames only (`dark` level), with DROID-SLAM poses and a monocular depth prior; C3VD `sigmoid_t1_a`. Left: the input the model saw; middle: its render brightened 4x for display; right: rendered depth.*
+
 A scene is a cloud of 3D Gaussians (position, size, orientation, opacity, colour) optimised so that its renders match the video frames ([gsplat](https://github.com/nerfstudio-project/gsplat)). It runs on the 9 C3VD sequences, which have a ground-truth surface mesh, with camera poses from the ground truth or from [odometry](../odometry), on clean and dark frames.
 
 ## Pipeline

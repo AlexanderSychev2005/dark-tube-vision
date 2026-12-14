@@ -33,6 +33,7 @@ python odometry/mast3r_slam_poses.py --seqs trans_t1_a                    # need
 python odometry/evaluate.py --root data/prepared/c3vd > odometry/results/c3vd.md
 python odometry/evaluate.py --root data/prepared/simcol --windows 300 1200 > odometry/results/simcol.md
 python odometry/ba.py                                                     # BA self-check on a synthetic tube
+python odometry/plot.py                                                   # figures below
 ```
 
 Each script writes `data/prepared/<dataset>/<seq>/poses_<tag>.npy`: (N, 4, 4) camera-to-world, NaN where the method gave no pose.
@@ -45,6 +46,10 @@ Both SLAM systems target CUDA; on AMD (ROCm, hipify at build time) they needed:
 - MASt3R-SLAM backends: `<cuda/std/limits>` → `<limits>`, `torch::linalg::linalg_norm(x)` → `x.norm()`, `x.type()` → `x.scalar_type()` in `AT_DISPATCH`; build the `asmk` Cython extension in place; make the `pyrealsense2` and viewer (`imgui`) imports optional and run with `--no-viz`. `mast3r_slam_poses.py` sets `PYTHONPATH` to the bundled mast3r / dust3r and `TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD=1`, since the official checkpoints are full pickles.
 
 ## Results
+
+![trajectories](results/trajectories.png)
+
+![errors](results/errors.png)
 
 Full per-sequence tables: [c3vd.md](results/c3vd.md), [simcol.md](results/simcol.md), [c3vdv2.md](results/c3vdv2.md); one row per run in `results/poses_*.jsonl`.
 

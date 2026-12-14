@@ -1,5 +1,5 @@
 """Fly-through video of a trained scene along the recorded camera path.
-  python gaussian_splatting/render_video.py gaussian_splatting/results/showcase/trans_t1_a_depth_cam
+  python gaussian_splatting/render_video.py gaussian_splatting/results/dark/droid_dark/sigmoid_t1_a_prior_cam_dark [dark]   (level of the shown frames)
 Left: real frame, middle: render, right: rendered depth. A green 'held out' mark = the model never saw that frame."""
 import os
 import sys
@@ -14,6 +14,7 @@ import train
 d = sys.argv[1].rstrip("/")
 ck = torch.load(d + "/scene.pt")
 train.a.poses = ck.get("poses", "gt")
+train.a.level = sys.argv[2] if len(sys.argv) > 2 else "clean"
 D = train.load(ck["seq"])
 H, W = D["rgb"].shape[1:3]
 params = {k: ck[k].to("cuda") for k in ("means", "scales", "quats", "opacities", "colors")}
