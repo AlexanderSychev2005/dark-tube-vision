@@ -31,7 +31,7 @@ Camera trajectory, median ATE as % of path length after Sim(3) alignment ([detai
 | XFeat-LG VO + BA | 3.1 | 7.8 | 9.3 | | 7.4 | fails | 14 fps, 0.1 GB |
 | **DROID-SLAM** | **0.81** | **1.63** | **0.38** | **1.68** | 8.3 | **20 mm** | 27 fps, 16 GB |
 
-3D reconstruction from video only, median distance of the surface to the ground-truth mesh ([details](gaussian_splatting#results)): DROID-SLAM poses 6.2 mm clean / 7.1 mm dark; classical VO 10.3 / 11.2 mm; ground-truth poses and depth 1.0 mm.
+3D reconstruction from video only, median distance of the surface to the ground-truth mesh ([details](gaussian_splatting#results)): DROID-SLAM poses 6.2 mm clean / 7.1 mm dark; classical VO 10.3 / 11.2 mm; ground-truth poses with the same depth prior 3.3 mm; ground-truth poses and depth 1.0 mm. Poses and the monocular depth prior each cost about half of the gap.
 
 ## Data
 

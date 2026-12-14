@@ -41,6 +41,7 @@ python odometry/droid_poses.py --seqs trans_t1_a --level dark
 python gaussian_splatting/depth_prior.py --seqs trans_t1_a --method droid_dark --level dark
 python gaussian_splatting/train.py --seqs trans_t1_a --poses droid_dark --depth prior --inits prior --lights cam --level dark --out gaussian_splatting/results/dark/droid_dark
 python gaussian_splatting/train.py --seqs trans_t1_a --inits random depth xfeat --lights none cam          # ground-truth poses and depth
+python gaussian_splatting/gt_sparse.py --seqs trans_t1_a                                                   # then depth_prior / train with --method / --poses gtsparse
 python gaussian_splatting/render_video.py gaussian_splatting/results/dark/droid_dark/trans_t1_a_prior_cam_dark
 python gaussian_splatting/report.py
 ```
@@ -53,12 +54,14 @@ From video only: poses from a method, depth from the prior, initialised from the
 |---|---|---|---|---|---|
 | ground truth, with GT depth (reference) | clean | 9 | 0.15 | 0.97 | 31.8 |
 | ground truth, with GT depth (reference) | dark | 9 | 0.05 | 0.66 | 30.7 |
+| ground truth, prior fitted to sparse GT depth (`gtsparse`) | clean | 9 | 3.8 | 3.3 | 31.5 |
+| ground truth, prior fitted to sparse GT depth (`gtsparse`) | dark | 9 | 5.1 | 3.3 | 30.8 |
 | DROID-SLAM | clean | 9 | 7.7 | 6.2 | 30.7 |
 | DROID-SLAM | dark | 9 | 7.4 | 7.1 | 30.4 |
 | XFeat-LG VO + BA | clean | 8 | 10.4 | 10.3 | 28.0 |
 | XFeat-LG VO + BA | dark | 8 | 10.4 | 11.2 | 29.9 |
 
-XFeat-LG VO lost `trans_t4_b`, so it has 8 sequences.
+XFeat-LG VO lost `trans_t4_b`, so it has 8 sequences. `gtsparse` (`gt_sparse.py`) gives the prior its best case: exact poses and exact sparse depth (16 px grid, every 4th frame, about as dense as DROID-SLAM key-frame depth), so it isolates the error of the prior itself.
 
 Ground-truth poses and depth, clean frames, mean over 9 sequences: initialisation and light model.
 
@@ -75,7 +78,7 @@ Every configuration (mean over sequences): [results/summary/report.md](results/s
 
 ## Findings
 
-- Geometry follows pose quality: with DROID-SLAM poses the surface is within about 6 mm, with the classical VO about 10 mm. The gap to the ground-truth reference (1 mm) is mostly the depth prior: one network depth per frame, scaled to sparse depth.
+- Geometry follows pose quality: with DROID-SLAM poses the surface is within about 6 mm, with the classical VO about 10 mm. Of the gap between DROID-SLAM (6.2 mm) and the ground-truth reference (1.0 mm), about 2.3 mm is the depth prior (3.3 mm even with exact poses and sparse depth) and about 3 mm the poses.
 - Darkness costs DROID-SLAM + prior about 1 mm of mesh distance on these short sequences. With ground-truth depth, darkness even helps the geometry: the noisy colour term weighs less against the depth term.
 - Initialising from depth gives the most accurate surface; the camera-light model lowers the mesh error with depth initialisation.
 
