@@ -17,3 +17,16 @@ def degrade(img, gain=1.0, gamma=1.0, shot=0, read=0.0, vignette=0.0, seed=0):
     if read:
         x = x + rng.normal(0, read, x.shape)
     return (np.clip(x, 0, 1) * 255).astype(np.uint8)
+
+
+LEVELS = {  # darker and noisier; gain scales brightness, shot = photons at full white, read = sensor noise
+    "clean": {},
+    "dim": dict(gain=0.5, shot=500, read=0.01, vignette=0.2),
+    "dark": dict(gain=0.25, shot=200, read=0.015, vignette=0.4),
+    "darker": dict(gain=0.12, shot=100, read=0.02, vignette=0.5),
+}
+
+
+def level(img, name, seed=0):
+    """degrade() with a named LEVELS preset; seed per frame so the noise differs between frames."""
+    return img if name == "clean" else degrade(img, **LEVELS[name], seed=seed)

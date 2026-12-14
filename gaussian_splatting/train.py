@@ -1,7 +1,7 @@
 """3D Gaussian Splatting (gsplat) of one prepared C3VD sequence, scored on held-out frame blocks (8 of every 24 frames, 4-frame gap to training frames).
   python gaussian_splatting/train.py --seqs trans_t1_a --inits random depth xfeat --lights none cam                         # GT poses and depth
   python gaussian_splatting/train.py --seqs trans_t1_a --poses roma --depth prior --inits prior random --lights none cam   # from video only
---poses: gt or the method that made poses_<method>.npy (estimate_poses.py). --depth: depth supervision (gt | prior from depth_prior.py | none).
+--poses: gt or the method that made poses_<method>.npy (odometry/vo.py, odometry/*_poses.py). --depth: depth supervision (gt | prior from depth_prior.py | none).
 GT is then used only to align the estimated poses to mm and to score. Writes <out>/<seq>_<init>_<light>/{metrics.json, test/*.jpg, scene.pt, scene.ply}."""
 import argparse
 import json
@@ -18,6 +18,7 @@ from gsplat.strategy import DefaultStrategy
 from scipy.spatial import cKDTree
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "feature_matching"))
+import degrade
 from geometry import align_to
 
 SC = 0.1  # mm -> cm: keeps the scene a few units wide, which the optimiser learning rates expect
@@ -27,8 +28,9 @@ ap.add_argument("--root", default="data/prepared/c3vd")
 ap.add_argument("--seqs", nargs="+", default=["trans_t1_a"])
 ap.add_argument("--inits", nargs="+", default=["depth"], choices=["random", "depth", "xfeat", "prior"], help="depth = backprojected GT depth, prior = backprojected depth prior (needs --poses)")
 ap.add_argument("--lights", nargs="+", default=["none"], choices=["none", "cam"])
-ap.add_argument("--poses", default="gt", help="gt, or the method name of gaussian_splatting/estimate_poses.py output (roma, xfeat-lg)")
+ap.add_argument("--poses", default="gt", help="gt, or the pose tag: poses_<tag>.npy from odometry/ (droid, xfeat-lg_ba, ...)")
 ap.add_argument("--depth", default=None, choices=["gt", "prior", "none"], help="depth supervision in training: GT, gaussian_splatting/depth_prior.py output, or none")
+ap.add_argument("--level", default="clean", choices=list(degrade.LEVELS), help="darken train and test frames (PSNR is then against the dark frames; depth and mesh errors stay comparable)")
 ap.add_argument("--iters", type=int, default=7000)
 ap.add_argument("--points", type=int, default=100_000, help="initial Gaussians")
 ap.add_argument("--out", default="gaussian_splatting/results/runs")
@@ -47,7 +49,7 @@ def load(seq):
             prior = np.load(f"{d}/depth_prior_{a.poses}.npy").astype(np.float32) * sc * SC
     P[:, :3, 3] *= SC
     n = len(P)
-    rgb = np.stack([cv2.imread(f"{d}/rgb/{i:04d}.png")[..., ::-1] for i in range(n)])
+    rgb = np.stack([degrade.level(cv2.imread(f"{d}/rgb/{i:04d}.png")[..., ::-1], a.level, seed=i) for i in range(n)])
     dep = np.stack([cv2.imread(f"{d}/depth/{i:04d}.png", cv2.IMREAD_UNCHANGED) for i in range(n)]).astype(np.float32) / 100 * SC  # cm
     return dict(K=np.array(cam["K"], np.float32), c2w=P, rgb=rgb, depth=dep, prior=prior, mesh=f"{d}/coverage_mesh.obj", n=n)
 
@@ -140,7 +142,7 @@ def write_ply(path, p):
 
 
 def run(seq, init, light):
-    name = f"{seq}_{init}_{'cam' if light else 'none'}"
+    name = f"{seq}_{init}_{'cam' if light else 'none'}" + ("" if a.level == "clean" else "_" + a.level)
     out = f"{a.out}/{name}"
     os.makedirs(out + "/test", exist_ok=True)
     torch.manual_seed(0)
@@ -189,7 +191,7 @@ def run(seq, init, light):
             o.step()
             o.zero_grad(set_to_none=True)
     train_s = time.time() - t0
-    m = dict(seq=seq, poses=a.poses, depth=a.depth, init=init, light=bool(light), gaussians=int(params["means"].shape[0]), train_sec=round(train_s), gpu_mb=round(torch.cuda.max_memory_allocated() / 2**20))
+    m = dict(seq=seq, level=a.level, poses=a.poses, depth=a.depth, init=init, light=bool(light), gaussians=int(params["means"].shape[0]), train_sec=round(train_s), gpu_mb=round(torch.cuda.max_memory_allocated() / 2**20))
     ps, ss, ls, de = [], [], [], []
     import lpips
 

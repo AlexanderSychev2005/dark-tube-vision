@@ -12,5 +12,5 @@ data/prepared/
 !*/results/**/report.md
 !*/results/**/plots/*
 !*/results/summary/*
-!*/results/poses/**
-!*/results/est_poses_depth_prior/*/flythrough.mp4
+!odometry/results/*
+!odometry/results/logs/*

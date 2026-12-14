@@ -1,0 +1,9 @@
+{"seq": "c1_full_t1_v1", "tag": "static", "tracked": 1.0, "ate_mm": 157.611, "ate_pct": 1.85, "path_mm": 8518.4, "drift_300": [22.9, 455.9], "drift_1000": [46.3, 1495.7], "drift_3000": [63.8, 4325.7]}
+{"seq": "c1_full_t1_v1", "tag": "droid", "tracked": 1.0, "ate_mm": 149.452, "ate_pct": 1.75, "rot_med_deg": 43.98, "path_mm": 8518.4, "drift_300": [14.3, 455.9], "drift_1000": [35.2, 1495.7], "drift_3000": [46.7, 4325.7]}
+{"seq": "c1_full_t1_v1", "tag": "droid_dark", "tracked": 1.0, "ate_mm": 152.641, "ate_pct": 1.79, "rot_med_deg": 32.93, "path_mm": 8518.4, "drift_300": [12.4, 455.9], "drift_1000": [25.4, 1495.7], "drift_3000": [33.7, 4325.7]}
+{"seq": "c1_full_t1_v1", "tag": "mast3r-slam", "tracked": 0.0009090909090909091, "drift_300": null, "drift_1000": null, "drift_3000": null}
+{"seq": "c1_full_t1_v1", "tag": "xfeat-lg_ba", "tracked": 0.013454545454545455, "drift_300": null, "drift_1000": null, "drift_3000": null}
+{"seq": "c2_full_t1_v1", "tag": "static", "tracked": 1.0, "ate_mm": 133.374, "ate_pct": 1.73, "path_mm": 7726.7, "drift_300": [20.8, 412.8], "drift_1000": [40.0, 1318.5], "drift_3000": [71.2, 3822.4]}
+{"seq": "c2_full_t1_v1", "tag": "droid", "tracked": 1.0, "ate_mm": 43.325, "ate_pct": 0.56, "rot_med_deg": 9.42, "path_mm": 7726.7, "drift_300": [4.5, 412.8], "drift_1000": [3.9, 1318.5], "drift_3000": [6.2, 3822.4]}
+{"seq": "c2_full_t1_v1", "tag": "mast3r-slam", "tracked": 0.0005454545454545455, "drift_300": null, "drift_1000": null, "drift_3000": null}
+{"seq": "c2_full_t1_v1", "tag": "xfeat-lg_ba", "tracked": 0.018, "drift_300": null, "drift_1000": null, "drift_3000": null}

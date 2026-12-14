@@ -1,4 +1,4 @@
-"""Dense depth prior without GT: Depth-Anything gives relative inverse depth, an affine fit to the sparse VO depth of each frame (gaussian_splatting/estimate_poses.py) sets its scale.
+"""Dense depth prior without GT: Depth-Anything gives relative inverse depth, an affine fit to the sparse VO depth of each frame (odometry/vo.py) sets its scale.
   python gaussian_splatting/depth_prior.py --seqs trans_t1_a --method roma [--model depth-anything/Depth-Anything-V2-Base-hf]
 Writes data/prepared/c3vd/<seq>/depth_prior_<method>.npy (N, H, W) float16 in the VO scale; prints its error vs GT depth (GT only used for this score)."""
 import argparse
@@ -12,12 +12,14 @@ from PIL import Image
 from transformers import pipeline
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "feature_matching"))
+import degrade
 from geometry import align_to
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--root", default="data/prepared/c3vd")
 ap.add_argument("--seqs", nargs="+", required=True)
-ap.add_argument("--method", default="roma")
+ap.add_argument("--method", default="roma", help="pose tag from odometry/vo.py or odometry/*_poses.py, e.g. roma, roma_dark_ba")
+ap.add_argument("--level", default="clean", choices=list(degrade.LEVELS), help="darken frames before the depth network")
 ap.add_argument("--model", default="depth-anything/Depth-Anything-V2-Base-hf")
 a = ap.parse_args()
 pipe = pipeline("depth-estimation", model=a.model, device=0)
@@ -40,7 +42,7 @@ for seq in a.seqs:
     out, prev = [], None
     for i in range(n):
         m = z["frame"] == i
-        img = Image.open(f"{d}/rgb/{i:04d}.png").convert("RGB")
+        img = Image.fromarray(degrade.level(np.array(Image.open(f"{d}/rgb/{i:04d}.png").convert("RGB")), a.level, seed=i))
         dp = pipe(img)["predicted_depth"].float()
         p = dp.reshape(1, 1, *dp.shape[-2:])
         p = torch.nn.functional.interpolate(p, size=img.size[::-1], mode="bilinear")[0, 0].numpy()

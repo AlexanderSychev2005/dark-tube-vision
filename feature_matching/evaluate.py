@@ -18,12 +18,7 @@ import geometry
 import methods
 import viz
 
-LEVELS = {  # darker and noisier; gain scales brightness, shot = photons at full white, read = sensor noise
-    "clean": {},
-    "dim": dict(gain=0.5, shot=500, read=0.01, vignette=0.2),
-    "dark": dict(gain=0.25, shot=200, read=0.015, vignette=0.4),
-    "darker": dict(gain=0.12, shot=100, read=0.02, vignette=0.5),
-}
+LEVELS = degrade.LEVELS
 ap = argparse.ArgumentParser()
 ap.add_argument("--pairs", nargs="+", required=True)
 ap.add_argument("--methods", nargs="+", default=methods.NAMES)

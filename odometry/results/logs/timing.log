@@ -1,0 +1,14 @@
+20
+== vo xfeat-lg
+| 16.8 fps, peak GPU 0.1 GB | ATE rmse 7.63 mm (path 53 mm), rot err median 2.45 max 12.39 deg, scale 3.33
+== vo xfeat-lg ba
+| 14.0 fps, peak GPU 0.1 GB | ATE rmse 5.25 mm (path 53 mm), rot err median 0.97 max 4.82 deg, scale 2.66
+== droid
+sigmoid_t1_a 700 frames 26.9 fps, peak GPU 15.7 GB
+== mast3r-slam
+sigmoid_t1_a key frames 3 of 700 6.1 fps (incl. model load)
+== vggt
+sigmoid_t1_a frames 234 of 700 fps 19.8 peak GB 23.0
+== colmap
+sigmoid_t1_a models 2 registered 487 of 700 310 s
+TIMING_DONE

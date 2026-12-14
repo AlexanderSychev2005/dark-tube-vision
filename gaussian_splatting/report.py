@@ -18,10 +18,10 @@ for f in sorted(glob.glob(root + "/**/summary.jsonl", recursive=True)):
     for l in open(f):
         r = json.loads(l)
         p = r.get("poses", "gt")
-        runs[(r["seq"], p, r.get("depth", "gt" if p == "gt" else "none"), r["init"], r["light"])] = r
+        runs[(r["seq"], p, r.get("depth", "gt" if p == "gt" else "none"), r["init"], r["light"], r.get("level", "clean"))] = r
 cfgs = sorted({k[1:] for k in runs}, key=lambda c: (c[0] != "gt", c))
 KEYS = ["psnr", "ssim", "lpips", "depth_err_mm", "mesh_dist_mm", "gaussians"]
-name = lambda c: f"poses {c[0]}, depth {c[1]}, init {c[2]}, {'light' if c[3] else 'no light'}"
+name = lambda c: f"poses {c[0]}, depth {c[1]}, init {c[2]}, {'light' if c[3] else 'no light'}, {c[4]}"
 rows = {c: [r for q, r in runs.items() if q[1:] == c] for c in cfgs}
 mean = {c: {k: np.mean([r[k] for r in rs]) for k in KEYS} for c, rs in rows.items()}
 os.makedirs(root + "/summary", exist_ok=True)
