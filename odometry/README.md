@@ -30,8 +30,9 @@ python odometry/vo.py --seqs trans_t1_a --method xfeat-lg --level dark --ba     
 python odometry/colmap_poses.py --seqs trans_t1_a
 python odometry/vggt_poses.py --seqs trans_t1_a
 python odometry/mast3r_slam_poses.py --seqs trans_t1_a                    # needs a MASt3R-SLAM checkout (--repo) with its checkpoints
-python odometry/evaluate.py --root data/prepared/c3vd > odometry/results/c3vd.md
-python odometry/evaluate.py --root data/prepared/simcol --windows 300 1200 > odometry/results/simcol.md
+python odometry/evaluate.py --root data/prepared/c3vd --out odometry/results/poses_c3vd.jsonl > odometry/results/c3vd.md
+python odometry/evaluate.py --root data/prepared/simcol --windows 300 1200 --out odometry/results/poses_simcol.jsonl > odometry/results/simcol.md
+python odometry/evaluate.py --root data/prepared/c3vdv2 --windows 300 1000 3000 --out odometry/results/poses_c3vdv2.jsonl > odometry/results/c3vdv2.md
 python odometry/ba.py                                                     # BA self-check on a synthetic tube
 python odometry/plot.py                                                   # figures below
 ```
@@ -76,7 +77,7 @@ Median ATE % over the 9 sequences, and in how many of them the method is trackin
 | vggt | 9.8 | 0/13 | 50 mm | 102 mm |
 | mast3r-slam (3 runs) | fail 3/3 | 0/3 | | |
 | xfeat-lg + BA | 9.3 | 0/13 | 21 mm | 98 mm |
-| xfeat-lg + BA, dark (12 runs) | 7.4 | 0/12 | 36 mm | |
+| xfeat-lg + BA, dark (12 runs) | fail | 0/12 | 36 mm | |
 | **droid** | **0.38** | **13/13** | **0.8 mm** | **5.8 mm** |
 | droid, dim | 1.68 | 13/13 | 3.4 mm | 22 mm |
 | droid, dark | 8.3 | 2/13 | 19 mm | 92 mm |

@@ -7,7 +7,7 @@ Low light is simulated on top of the real frames at four levels (`clean`, `dim`,
 | Part | Question | Main result |
 |---|---|---|
 | [feature_matching](feature_matching) | Which matcher keeps working on dark, smooth frames, and at what cost? | RoMa and LoFTR hold up best; SIFT and ORB fail from `dark` on |
-| [odometry](odometry) | Which method gives a usable camera trajectory, how fast does it drift, how fast does it run, does low-light preprocessing help? | DROID-SLAM tracks every short sequence at every light level (0.8 → 1.6 % ATE); on 1 m trajectories drift grows from 6 mm (clean) to 22 mm (`dim`) per metre and tracking breaks at `dark`; auto-exposure + denoising does not fix it |
+| [odometry](odometry) | Which method gives a usable camera trajectory, how fast does it drift, how fast does it run, does low-light preprocessing help? | DROID-SLAM tracks all 9 short sequences down to `dark` and 8 of 9 at `darker` (0.8 → 1.6 % ATE); on 1 m trajectories drift grows from 6 mm (clean) to 22 mm (`dim`) per metre and tracking breaks at `dark`; auto-exposure + denoising does not fix it |
 | [gaussian_splatting](gaussian_splatting) | Can the wall be reconstructed in 3D from the video alone? | With DROID-SLAM poses and a monocular depth prior the surface is within about 6-7 mm, clean or dark |
 
 ![matches](docs/matching.jpg)
@@ -20,16 +20,16 @@ Low light is simulated on top of the real frames at four levels (`clean`, `dim`,
 
 ![trajectories](odometry/results/trajectories.png)
 
-Camera trajectory, median ATE as % of path length after Sim(3) alignment ([details](odometry#results)):
+Camera trajectory, median ATE as % of path length after Sim(3) alignment; in brackets, the sequences tracked where not all are; `fail` = none tracked ([details](odometry#results)):
 
 | | C3VD clean | C3VD darker | SimCol (≈1 m) clean | SimCol dim | SimCol dark | C3VDv2 (≈8 m) drift per 1.4 m | speed, MI300X |
 |---|---|---|---|---|---|---|---|
 | a camera that never moves | 22.2 | 22.2 | 9.8 | 9.8 | 9.8 | 43 mm | |
-| COLMAP | 0.87 (fails 4/9) | | fails | | | | 2.3 fps, CPU |
-| VGGT-1B | 7.4 | | 9.8 | | | | 20 fps, 23 GB |
-| MASt3R-SLAM | fails | | fails | | | | 6 fps |
-| XFeat-LG VO + BA | 3.1 | 7.8 | 9.3 | | 7.4 | fails | 14 fps, 0.1 GB |
-| **DROID-SLAM** | **0.81** | **1.63** | **0.38** | **1.68** | 8.3 | **20 mm** | 27 fps, 16 GB |
+| COLMAP | 0.87 (5/9) | | fail | | | | 2.3 fps, CPU |
+| VGGT-1B | 7.4 (5/9) | | fail | | | | 20 fps, 23 GB |
+| MASt3R-SLAM | fail | | fail | | | | 6 fps |
+| XFeat-LG VO + BA | 3.1 (6/9) | 7.8 (4/9) | fail | | fail | fail | 14 fps, 0.1 GB |
+| **DROID-SLAM** | **0.81** | **1.63** (8/9) | **0.38** | **1.68** | 8.3 (2/13) | **20 mm** | 27 fps, 16 GB |
 
 3D reconstruction from video only, median distance of the surface to the ground-truth mesh ([details](gaussian_splatting#results)): DROID-SLAM poses 6.2 mm clean / 7.1 mm dark; classical VO 10.3 / 11.2 mm; ground-truth poses with the same depth prior 3.3 mm; ground-truth poses and depth 1.0 mm. Poses and the monocular depth prior each cost about half of the gap.
 
